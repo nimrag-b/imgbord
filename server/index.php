@@ -12,6 +12,9 @@
 			      <input type="submit" value="Upload Image" name="submit">
 		</form>
 
+	<footer>
+	<?php include '../lib/footer.php'; ?>
+	</footer>
 
 	</body>
 

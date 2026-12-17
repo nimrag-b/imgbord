@@ -38,5 +38,9 @@ foreach($files as $img){
 }
 ?>
 </ul>
+
+	<footer>
+	<?php include '../lib/footer.php'; ?>
+	</footer>
 </body>
 </html>
