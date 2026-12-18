@@ -1,5 +1,12 @@
 <?php
-$target_dir = "uploads/";
+session_start();
+if (!isset($_SESSION['username'])) {
+    echo "User not logged in";
+    exit();
+}
+$username = $_SESSION['username'];
+
+$target_dir = "uploads/". $username . "/";
 
 $target_file = $target_dir . "/" . htmlspecialchars($_POST["fname"]);
 

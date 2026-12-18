@@ -4,13 +4,11 @@
 		<h1>imgbord.com</h1>
 		<br>
 
-		<a href=gallery.php>Gallery</a>
-		<br>
-		<form action="upload.php" method="post" enctype="multipart/form-data">
-			  Select image to upload:
-			    <input type="file" name="fileToUpload" id="fileToUpload">
-			      <input type="submit" value="Upload Image" name="submit">
-		</form>
+		<a href="./account.php">Account</a>
+		<a href="./login.php">Login</a>
+		<a href="./register.php">Register</a>
+		<a href="./gallery.php">Gallery</a>
+		
 
 	<footer>
 	<?php include '../lib/footer.php'; ?>

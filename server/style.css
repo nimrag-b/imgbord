@@ -1,0 +1,15 @@
+
+.loginform{
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+.loginform div{
+    margin-bottom: 0.5em;
+}
+
+.loginform h4{
+    margin-bottom: 0.5em;
+}

@@ -1,5 +1,17 @@
 <?php
-$target_dir = "uploads/";
+
+session_start();
+if (!isset($_SESSION['username'])) {
+    echo "User not logged in";
+    exit();
+}
+$username = $_SESSION['username'];
+
+$target_dir = "uploads/". $username . "/";
+
+if (!file_exists($target_dir)) {
+    mkdir($target_dir, 0777, true);
+}
 
 $target_file = $target_dir . basename($_FILES["fileToUpload"]["name"]);
 
@@ -49,7 +61,7 @@ else{
 	}
 	else{
 		 
-		echo "there was an error uploading.";
+		echo "file err: there was an error uploading.";
 	}
 }
 
